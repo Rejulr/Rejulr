@@ -52,7 +52,7 @@ I enjoy building scalable applications, designing clean architectures, optimizin
 
 ---
 
-### 📊 GitHub Statistics
+
 
 <div align="center">
 
